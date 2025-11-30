@@ -4,11 +4,16 @@
         <a class="navbar-brand" href="index.php">
 					      <img src="media/logo.png" alt="logo" class="img-fluid">
 					    </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="icon-bar icon-bar-1"></span>
-                        <span class="icon-bar icon-bar-2"></span>
-                        <span class="icon-bar icon-bar-3"></span>
-                    </button>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu"
+                aria-controls="mainMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="icon-bar icon-bar-1"></span>
+            <span class="icon-bar icon-bar-2"></span>
+            <span class="icon-bar icon-bar-3"></span>
+        </button>
         <div class="collapse navbar-collapse" id="mainMenu">
           <ul class="navbar-nav ml-auto text-uppercase f1">
             <li>
@@ -31,5 +36,5 @@
       </nav>
     </div>
   </header>
-  <br><br><br>
+  
   

@@ -42,9 +42,7 @@ body {
     justify-content: flex-end;
 }
 
-/* ---- HOVER ANIMADO ---- */
 
-/* Efecto: elevar + sombra suave */
 .elemento-card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -54,7 +52,7 @@ body {
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
 }
 
-/* Efecto en la imagen: leve zoom */
+
 .elemento-card img {
     transition: transform 0.3s ease;
 }
@@ -125,9 +123,63 @@ body {
   background: #000;
 }
 
+@media (max-width: 992px) {
+
+ 
+  #mainMenu {
+    position: fixed;
+    top: 0;
+    right: -280px; 
+    width: 280px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95); 
+    padding-top: 100px;
+    transition: right 0.4s ease;
+    display: flex !important;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  #mainMenu.show {
+    right: 0;
+  }
+
+
+  #mainMenu ul {
+    flex-direction: column !important;
+    text-align: left;
+    width: 100%;
+    padding-left: 30px;
+  }
+
+  #mainMenu li {
+    margin: 18px 0 !important;
+  }
+
+  #mainMenu li > a {
+    color: #fff !important;  
+  }
+}
+
+.close-menu-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    color: #fff;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 99999;
+    outline: none;
+  }
+
+  .close-menu-btn:hover {
+    color: #bbb;
+  }
 
 .main-header {
-  position: fixed;
+  position: relative;
   top: 25px;
   left: 0;
   width: 100%;
